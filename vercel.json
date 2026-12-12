@@ -1,0 +1,252 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "installCommand": "npm install",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/:page(aidenshoroz|AidenShoroz)",
+      "destination": "/aidenshoroz.html"
+    },
+    {
+      "source": "/:page(shajidbinkhorshed|ShajidBinKhorshed)",
+      "destination": "/shajidbinkhorshed.html"
+    },
+    {
+      "source": "/:page(shahmirahmedriddo|ShahmirAhmedRiddo)",
+      "destination": "/shahmirahmedriddo.html"
+    },
+    {
+      "source": "/:page(vision|services|projects|legal|start|academy)",
+      "destination": "/:page.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; frame-src 'self' https://polrware.vercel.app https://drydown.space https://pllya.vercel.app; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains; preload"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+        },
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/((?!assets/).*)\\.(png|jpg|jpeg|webp|gif|svg|ico)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, stale-while-revalidate=86400"
+        }
+      ]
+    }
+  ],
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/images/:dir(brand|illustrations|work)/anqariondevs-:rest",
+      "destination": "/images/:dir/anqarion-:rest",
+      "permanent": true
+    },
+    {
+      "source": "/images/people/:name-anqariondevs.:ext",
+      "destination": "/images/people/:name-anqarion.:ext",
+      "permanent": true
+    },
+    {
+      "source": "/:page(shamirahmedriddo|ShamirAhmedRiddo)",
+      "destination": "/shahmirahmedriddo",
+      "permanent": true
+    },
+    {
+      "source": "/:page(KodaAi|kodaai|kodaAi|Kodaai|KODAAI|koda|Koda|KODA)",
+      "destination": "https://kodaai-app.vercel.app",
+      "permanent": false
+    },
+    {
+      "source": "/:path((?!api/).*)",
+      "has": [{ "type": "host", "value": "nonamedev.vercel.app" }],
+      "destination": "https://anqarion.com/:path",
+      "permanent": true
+    },
+    {
+      "source": "/:page(policy|terms|privacy|privacy-policy|refunds|refund-policy|cookies|copyright)",
+      "destination": "/legal",
+      "permanent": true
+    },
+    {
+      "source": "/startplan",
+      "destination": "/start",
+      "permanent": true
+    },
+    {
+      "source": "/anqariondevs-logo.png",
+      "destination": "/images/brand/anqarion-logo.png",
+      "permanent": true
+    },
+    {
+      "source": "/anqariondevs-logo-64.png",
+      "destination": "/images/brand/anqarion-logo-64.png",
+      "permanent": true
+    },
+    {
+      "source": "/anqariondevs-logo-96.png",
+      "destination": "/images/brand/anqarion-logo-96.png",
+      "permanent": true
+    },
+    {
+      "source": "/anqariondevs-logo-black.png",
+      "destination": "/images/brand/anqarion-logo-black.png",
+      "permanent": true
+    },
+    {
+      "source": "/anqariondevs-logo-green.webp",
+      "destination": "/images/brand/anqarion-logo-blue.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/brand/anqarion-logo-green.webp",
+      "destination": "/images/brand/anqarion-logo-blue.webp",
+      "permanent": true
+    },
+    {
+      "source": "/og-card.jpg",
+      "destination": "/images/brand/anqarion-website-preview.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/polrware-tablet.webp",
+      "destination": "/images/work/anqarion-polrware-storefront-tablet.webp",
+      "permanent": true
+    },
+    {
+      "source": "/polrware-tablet-760.webp",
+      "destination": "/images/work/anqarion-polrware-storefront-tablet-760.webp",
+      "permanent": true
+    },
+    {
+      "source": "/polrware-home.jpg",
+      "destination": "/images/work/anqarion-polrware-storefront-homepage.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/drydown-tablet.webp",
+      "destination": "/images/work/anqarion-drydown-fragrance-diary-tablet.webp",
+      "permanent": true
+    },
+    {
+      "source": "/drydown-tablet-760.webp",
+      "destination": "/images/work/anqarion-drydown-fragrance-diary-tablet-760.webp",
+      "permanent": true
+    },
+    {
+      "source": "/drydown-desktop.jpg",
+      "destination": "/images/work/anqarion-drydown-fragrance-diary-homepage.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/drydown-mobile.jpg",
+      "destination": "/images/work/anqarion-drydown-fragrance-diary-mobile.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/aiden-shoroz-ceo-anqariondevs.jpg",
+      "destination": "/images/people/aiden-shoroz-ceo-founder-anqarion.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/aiden-shoroz-ceo-anqariondevs.webp",
+      "destination": "/images/people/aiden-shoroz-ceo-founder-anqarion.webp",
+      "permanent": true
+    },
+    {
+      "source": "/user-avatar.png",
+      "destination": "/images/people/client-avatar.png",
+      "permanent": true
+    },
+    {
+      "source": "/build-maker-480.webp",
+      "destination": "/images/illustrations/anqarion-developer-building-product-480.webp",
+      "permanent": true
+    },
+    {
+      "source": "/build-maker-640.webp",
+      "destination": "/images/illustrations/anqarion-developer-building-product-640.webp",
+      "permanent": true
+    },
+    {
+      "source": "/build-maker-960.webp",
+      "destination": "/images/illustrations/anqarion-developer-building-product-960.webp",
+      "permanent": true
+    },
+    {
+      "source": "/build-maker-v2.webp",
+      "destination": "/images/illustrations/anqarion-developer-building-product.webp",
+      "permanent": true
+    },
+    {
+      "source": "/vision-team-900.webp",
+      "destination": "/images/illustrations/anqarion-team-vision-900.webp",
+      "permanent": true
+    },
+    {
+      "source": "/vision-team-v2.webp",
+      "destination": "/images/illustrations/anqarion-team-vision.webp",
+      "permanent": true
+    },
+    {
+      "source": "/deploy-system-900.webp",
+      "destination": "/images/illustrations/anqarion-deploy-system-900.webp",
+      "permanent": true
+    },
+    {
+      "source": "/deploy-system-v2.webp",
+      "destination": "/images/illustrations/anqarion-deploy-system.webp",
+      "permanent": true
+    },
+    {
+      "source": "/growth-metrics.png",
+      "destination": "/images/illustrations/anqarion-growth-metrics.png",
+      "permanent": true
+    },
+    {
+      "source": "/404-v2.webp",
+      "destination": "/images/illustrations/anqarion-404-page-not-found.webp",
+      "permanent": true
+    }
+  ]
+}

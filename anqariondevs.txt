@@ -1,0 +1,92 @@
+ANQARIONDEVS: PROJECT OVERVIEW & FILE INVENTORY
+==============================================
+
+Studio
+------
+Name: Anqariondevs (Build. Deploy. Grow.)
+Contact: hello@anqariondevs.com | WhatsApp: +880 1982-607414
+Stack: React 19, TypeScript 5.7, Vite 8, CSS Layers (@layer reset, base, components),
+       @fontsource/open-sans, @phosphor-icons/react, simple-icons.
+
+Team Emails (@anqariondevs.com)
+-----------------------------
+KodaAi runs four of these inboxes (one model, each inbox with its own job and name; see "KodaAi" below).
+- ceo@anqariondevs.com              CEO (Aiden Shoroz); receives lead notifications; C-suite clearance on koda@
+- koda@anqariondevs.com             KodaAi terminal for the company: ask Koda to do something or hand you a file
+                                  (file requests, inbox summary, site status, source code zip)
+- mahirachowdhury@anqariondevs.com  Bookings: meetings, schedules, project bookings, passing info between client and team;
+                                  sender of automated client and team emails (Brevo verified)
+- arhamnishat@anqariondevs.com      Relations: loyal and important clients, answered with the animated personal reply card
+- contact@anqariondevs.com          General clients and curious people: questions and help
+- support@anqariondevs.com          Support for existing clients
+
+Architecture & Routes
+---------------------
+Client-side history routing in src/App.tsx (titles and descriptions in src/seo.ts, prerendered by vite.config.ts):
+- /                 Home (Hero bento frame, studio bar, ticker, Polrware featured work,
+                    who we build for, services, capabilities, measured quality, process)
+- /vision           VisionPage: studio principles and beliefs
+- /services         ServicesPage: three core service pillars and engagement models
+- /projects         ProjectsPage: interactive Polrware & Drydown case studies (desktop/mobile)
+- /aidenshoroz      AidenShorozPage: founder profile, focus, ventures, certifications (also /AidenShoroz)
+- /KodaAi           KodaAiPage: the in-house AI assistant (canonical /KodaAi; /kodaai and other spellings rewrite to it)
+- /legal            LegalPage: Privacy Policy, Terms & Conditions, Licensing & Credits
+                    (also matched via /policy and /terms)
+- /start            StartProjectPage: conversational project brief & call-booking flow
+                    (?mode=meeting supported; also matched via /startplan)
+- /404              NotFoundPage: fallback error view
+
+Shared UI & Visual Effects (src/components.tsx & src/index.css)
+---------------------------------------------------------------
+- SiteHeader: Floating gooey pill navigation bar (SVG #nav-goo filter) + mobile drawer
+- PixelDissolve: Scroll-linked HTML5 canvas pixel dissolve transition on dark panels
+- MetricsTiles: Lighthouse & delivery benchmark tile grid
+- TechChip / BrandIcon: Capability technology chips via simple-icons & Phosphor Icons
+- SiteAssistant: Scripted floating chat (no API, no network) answering only Anqariondevs questions;
+  a small "by KodaAi" link under the input opens /KodaAi, and the KodaAi page's "Ask KodaAi" button opens the chat
+- ContactCTA & SiteFooter: Shared closing CTA and footer across non-/start routes (footer links KodaAi)
+- Button Hover Animation: CSS @property --blob-r organic perimeter-blob fill across pill CTAs
+
+KodaAi (the assistant behind the site chat and the team's email)
+----------------------------------------------------------------
+- Code: ~/Desktop/KodaAi/src/koda/mail (inboxes.py routing, agent.py loop, terminal.py koda@, files.py file fetching,
+  access.py clearance, templates.py email designs, knowledge.py facts and rules)
+- Runs on: a Kaggle notebook, always on, handing over to a fresh session before the 12 hour cap; restarted by
+  GitHub Actions (aidnth14/koda-mail-runner) and a Mac watchdog. Open qwen3 8B on Ollama inside the notebook:
+  client email is never sent to an outside AI service.
+- Routing: VIP clients always land with Arham; contact@ hands meeting and project bookings to Mahira; the receiving
+  inbox answers in its own name, threaded to the client's email.
+- Safety: money, contracts, complaints, legal and deadlines become drafts for a person; prompt injection, phishing,
+  CEO impersonation and bank detail change requests are skipped and flagged. Every release must pass the email test suite.
+- koda@ files: attachments in the inboxes Koda runs, git repos (read-only deploy key) and Google Drive / Docs / Sheets
+  (service account, once connected). Clearance per file: C-suite everything, owners their own files, maintainers
+  internal files, confidential to owner and C-suite only, secrets never. Unverified senders confirm with a one-time code.
+  Files only ever go back to the requester's own address.
+
+Folder Structure
+----------------
+- src/                         Application source code
+- api/                         Vercel serverless functions (lead.ts: Brevo emails)
+- scripts/                     indexnow.mjs (ping search engines after a production deploy)
+- public/                      Root files only: favicons, robots.txt, sitemap.xml, llms.txt, Google verification
+- public/images/brand/         Logos and the social preview card
+- public/images/email/         Email assets: lead confirmation art (confirm-*), Arham's reply hero (reply-hero.gif/png), icons
+- public/images/work/          Project screenshots and mockups (Polrware, Drydown)
+- public/images/people/        Portrait of Aiden Shoroz, client avatar
+- public/images/illustrations/ Site illustrations (responsive sizes)
+- public/images/edu/           University and Coursera logos
+- public/images/social/        Social profile icons
+- public/reports/              SEO audit report (PDF)
+Image file names carry "anqariondevs" keywords for Google Images; old URLs 301-redirect in vercel.json.
+
+Code Files (9 total; src/seo.ts was added for SEO, the old limit was 8)
+-----------------------------------------------------------------------
+1. index.html         HTML shell and #root mount point
+2. vite.config.ts     Vite configuration, plugins, per-route prerender, llms-full.txt, dev/preview server (port 8443)
+3. src/main.tsx       React 19 entrypoint, Open Sans font imports, and Vite client types
+4. src/App.tsx        Root app shell, client router, and home page sections
+5. src/components.tsx Shared UI components (Header, Footer, ContactCTA, Canvas Dissolve, Icons, Metrics)
+6. src/pages.tsx      Subpage views (Vision, KodaAi, Services, Projects, Legal, StartProject, NotFound, AidenShoroz)
+7. src/index.css      Design tokens, layout styles, responsive rules, and button blob hover CSS
+8. src/assistant.tsx  Site assistant UI and knowledge base (lazy loaded after idle)
+9. src/seo.ts         Route titles and descriptions, canonical spellings, official profiles and JSON-LD nodes

@@ -1,0 +1,1191 @@
+/* Anqarion Academy page. Ported from a Figma Make design; every class is ac- prefixed
+   and scoped under .acad so it cannot collide with the site's own .hero/.shell/.button rules. */
+.acad { background: #f7f6ef; color: #20231e; padding-bottom: 8px; }
+.acad button { cursor: pointer; }
+.acad button:focus-visible, .acad a:focus-visible { outline: 3px solid #008c61; outline-offset: 5px; }
+.acad ::selection { background: #d9ed9a; color: #20231e; }
+.acad .ac-shell {
+  width: min(1280px, calc(100% - 112px));
+  margin-inline: auto;
+}
+.acad .ac-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 36px;
+  border: 1px solid #20231e;
+  border-radius: 5px;
+  padding: 15px 21px;
+  font-size: 13px;
+  font-weight: 550;
+  transition:
+    background 0.2s,
+    transform 0.2s;
+}
+.acad .ac-button:hover {
+  background: #dceeac;
+  transform: translateY(-2px);
+}
+.acad .ac-button.ac-dark {
+  background: #20231e;
+  color: #fffef8;
+}
+.acad .ac-button.ac-dark:hover {
+  background: #008e61;
+  border-color: #008e61;
+}
+.acad .ac-hero {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 20px;
+  padding-top: 65px;
+  padding-bottom: 61px;
+  align-items: center;
+}
+.acad .ac-eyebrow {
+  font-size: 10px;
+  letter-spacing: 1.65px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+.acad .ac-hero .ac-eyebrow {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  margin-bottom: 22px;
+}
+.acad .ac-live-dot {
+  width: 6px;
+  height: 6px;
+  background: #008e61;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+.acad .ac-hero h1 {
+  font-family: inherit;
+  font-size: clamp(62px, 6.5vw, 92px);
+  line-height: 1.025;
+  letter-spacing: -5px;
+  font-weight: 750;
+  position: relative;
+  width: fit-content;
+}
+.acad .ac-restless {
+  position: relative;
+}
+.acad .ac-restless svg {
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  width: 100%;
+  height: 18px;
+  color: #008e61;
+}
+.acad .ac-heading-asterisk {
+  position: absolute;
+  color: #008e61;
+  font-size: 79px;
+  bottom: -5px;
+  right: -85px;
+  font-weight: 400;
+  transform: rotate(12deg);
+}
+.acad .ac-hero-description {
+  margin: 29px 0 25px;
+  color: #606259;
+  font-size: 15px;
+  line-height: 1.75;
+}
+.acad .ac-hero-note {
+  font-size: 9px;
+  color: #6b6d63;
+  margin-top: 24px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.acad .ac-mini-orbit {
+  border: 1px solid #7e8174;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #20231e;
+  font-size: 12px;
+}
+.acad .ac-hero-visual {
+  position: relative;
+  padding-top: 13px;
+  margin-top: -8px;
+}
+.acad .ac-hero-visual img {
+  width: 110%;
+  max-width: none;
+  margin-left: -5%;
+  mix-blend-mode: multiply;
+}
+.acad .ac-image-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 9px;
+  letter-spacing: 1.4px;
+  transform: rotate(-5deg);
+  position: absolute;
+  top: 10px;
+  left: 40px;
+  z-index: 1;
+  background: #f7f6ef;
+  border: 1px solid #b4b6a7;
+  padding: 9px 14px;
+  border-radius: 4px;
+}
+.acad .ac-hero-sticker {
+  position: absolute;
+  right: -2px;
+  bottom: 26px;
+  background: #ede682;
+  border: 1px solid #20231e;
+  padding: 16px 20px 15px;
+  transform: rotate(7deg);
+  font-size: 18px;
+  line-height: 1.25;
+  font-weight: 600;
+  box-shadow: 3px 3px 0 #20231e;
+}
+.acad .ac-hero-sticker span {
+  font-size: 12px;
+  font-weight: 450;
+}
+.acad .ac-hero-sticker svg {
+  position: absolute;
+  width: 78px;
+  top: -40px;
+  right: 13px;
+  transform: rotate(-15deg);
+}
+.acad .ac-visual-caption {
+  display: block;
+  text-align: center;
+  font-size: 8px;
+  letter-spacing: 1px;
+  margin-top: 16px;
+  color: #6d6d60;
+}
+.acad .ac-ticker {
+  overflow: hidden;
+  border-block: 1px solid #20231e;
+  background: #008c5e;
+  color: #f5f3e6;
+  padding: 16px 0;
+}
+.acad .ac-ticker > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  min-width: 1130px;
+  gap: 30px;
+}
+.acad .ac-ticker span {
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: -0.55px;
+  white-space: nowrap;
+}
+.acad .ac-ticker svg {
+  width: 28px;
+  height: 28px;
+  color: #d5ed9a;
+  flex-shrink: 0;
+}
+.acad .ac-courses-section {
+  padding-top: 82px;
+  padding-bottom: 70px;
+}
+.acad .ac-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 35px;
+  gap: 25px;
+}
+.acad h2 {
+  font-family: inherit;
+  font-size: 42px;
+  font-weight: 650;
+  letter-spacing: -1.8px;
+  line-height: 1.2;
+}
+.acad .ac-section-heading h2 {
+  margin-top: 12px;
+}
+.acad .ac-section-heading h2 span {
+  color: #008e61;
+}
+.acad .ac-section-heading > p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #6b6d63;
+  margin-bottom: 4px;
+}
+.acad .ac-course-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #20231e26;
+  margin-bottom: 28px;
+  gap: 15px;
+}
+.acad .ac-filters {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+.acad .ac-filter {
+  font-size: 11px;
+  border: 1px solid #20231e33;
+  border-radius: 30px;
+  padding: 9px 16px;
+  transition: background 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.acad .ac-filter.ac-active {
+  color: #f7f6ef;
+  background: #20231e;
+  border-color: #20231e;
+}
+.acad .ac-filter:hover:not(.ac-active) {
+  background: #e7eadc;
+}
+.acad .ac-filter span {
+  font-size: 9px;
+  border-left: 1px solid #ffffff55;
+  padding-left: 8px;
+}
+.acad .ac-course-count {
+  font-size: 8px;
+  letter-spacing: 1px;
+  color: #77796e;
+}
+.acad .ac-course-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 39px 25px;
+}
+.acad .ac-course-card {
+  min-width: 0;
+}
+.acad .ac-art-panel {
+  display: block;
+  width: 100%;
+  position: relative;
+  border-radius: 9px;
+  overflow: hidden;
+  aspect-ratio: 1.57;
+  border: 1px solid #20231e12;
+}
+.acad .ac-lavender {
+  background: #c5b5e9;
+}
+.acad .ac-yellow {
+  background: #f0d773;
+}
+.acad .ac-blue {
+  background: #9cbce5;
+}
+.acad .ac-pink {
+  background: #e8b8cc;
+}
+.acad .ac-orange {
+  background: #ed9e7f;
+}
+.acad .ac-green {
+  background: #a9c894;
+}
+.acad .ac-art-code {
+  position: absolute;
+  top: 16px;
+  left: 17px;
+  font-size: 9px;
+  font-weight: 600;
+  border: 1px solid #20231e55;
+  padding: 4px 7px;
+  border-radius: 3px;
+  z-index: 1;
+  letter-spacing: 0.4px;
+}
+.acad .ac-art-tag {
+  position: absolute;
+  top: 22px;
+  right: 17px;
+  font-size: 7px;
+  letter-spacing: 0.6px;
+}
+.acad .ac-course-art {
+  width: 100%;
+  height: 100%;
+  padding-top: 8px;
+  transition: transform 0.4s;
+}
+.acad .ac-art-panel:hover .ac-course-art {
+  transform: scale(1.07) rotate(-2deg);
+}
+.acad .ac-art-arrow {
+  position: absolute;
+  bottom: 13px;
+  right: 14px;
+  background: #f7f6ef;
+  width: 29px;
+  height: 29px;
+  border: 1px solid #20231e;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+.acad .ac-art-arrow svg {
+  width: 14px;
+  height: 14px;
+}
+.acad .ac-card-meta {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 17px;
+  font-size: 9px;
+  color: #6c6f63;
+}
+.acad .ac-card-meta > span:first-child {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.acad .ac-card-meta > span:last-child {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.acad .ac-card-meta i {
+  width: 2px;
+  height: 2px;
+  background: #747669;
+  border-radius: 50%;
+}
+.acad .ac-course-card h3 {
+  margin: 10px 0 17px;
+  font-size: 23px;
+  letter-spacing: -0.65px;
+  font-family: inherit;
+  line-height: 1.35;
+  font-weight: 650;
+  max-width: 90%;
+  min-height: 62px;
+}
+.acad .ac-course-card h3 button {
+  text-align: left;
+}
+.acad .ac-course-card h3 button:hover {
+  color: #008e61;
+}
+.acad .ac-card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #20231e26;
+  padding-top: 12px;
+  font-size: 10px;
+}
+.acad .ac-card-bottom > span {
+  color: #77796e;
+}
+.acad .ac-card-bottom strong {
+  font-size: 14px;
+  font-weight: 550;
+  color: #20231e;
+  margin-left: 3px;
+}
+.acad .ac-card-bottom button {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-weight: 550;
+}
+.acad .ac-card-bottom button svg {
+  width: 14px;
+}
+.acad .ac-card-bottom button:hover {
+  color: #008e61;
+}
+.acad .ac-course-footnote {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  font-size: 11px;
+  color: #717467;
+  margin-top: 42px;
+}
+.acad .ac-course-footnote > span {
+  color: #008e61;
+  margin-right: 4px;
+}
+.acad .ac-course-footnote a {
+  color: #20231e;
+  border-bottom: 1px solid #20231e70;
+}
+.acad .ac-approach-section {
+  background: #eaeade;
+  border-block: 1px solid #20231e1c;
+}
+.acad .ac-approach-inner {
+  padding-block: 72px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+}
+.acad .ac-approach-copy {
+  position: relative;
+}
+.acad .ac-approach-copy h2 {
+  margin-top: 17px;
+}
+.acad .ac-approach-copy h2 span {
+  color: #008e61;
+}
+.acad .ac-approach-copy > p:not(.ac-eyebrow) {
+  font-size: 13px;
+  color: #66695b;
+  line-height: 1.8;
+  max-width: 340px;
+  margin: 23px 0;
+}
+.acad .ac-text-link {
+  display: inline-flex;
+  gap: 28px;
+  align-items: center;
+  font-size: 12px;
+  border-bottom: 1px solid #20231e;
+  padding-bottom: 6px;
+}
+.acad .ac-text-link:hover {
+  color: #008e61;
+}
+.acad .ac-text-link svg {
+  width: 16px;
+}
+.acad .ac-approach-spark {
+  position: absolute;
+  color: #008e61;
+  width: 64px;
+  right: -10px;
+  bottom: 9px;
+  transform: rotate(10deg);
+}
+.acad .ac-principles > div {
+  display: flex;
+  gap: 17px;
+  border-bottom: 1px solid #20231e30;
+  padding: 21px 0;
+  align-items: flex-start;
+}
+.acad .ac-principles > div:first-child {
+  padding-top: 0;
+}
+.acad .ac-principles > div:last-child {
+  padding-bottom: 0;
+  border: 0;
+}
+.acad .ac-principle-number {
+  font-size: 9px;
+  padding-top: 4px;
+  color: #717465;
+}
+.acad .ac-principles h3 {
+  font-size: 16px;
+  font-weight: 550;
+  letter-spacing: -0.3px;
+}
+.acad .ac-principles p {
+  margin-top: 8px;
+  color: #707263;
+  font-size: 12px;
+  line-height: 1.75;
+  max-width: 310px;
+}
+.acad .ac-principle-icon {
+  margin-left: auto;
+  font-size: 30px;
+  font-weight: 400;
+  color: #008e61;
+  line-height: 1;
+}
+.acad .ac-faq-section {
+  display: grid;
+  grid-template-columns: 0.85fr 1.3fr;
+  gap: 100px;
+  padding-block: 80px;
+}
+.acad .ac-faq-section h2 {
+  margin-top: 13px;
+}
+.acad .ac-faq-doodle {
+  color: #008e61;
+  font-size: 60px;
+  font-weight: 500;
+  font-style: italic;
+  border: 2px solid #008e61;
+  width: 64px;
+  height: 74px;
+  border-radius: 50%;
+  transform: rotate(-18deg);
+  display: grid;
+  place-items: center;
+  margin: 26px 0 0 12px;
+  line-height: 1;
+}
+.acad .ac-faq {
+  border-bottom: 1px solid #20231e35;
+}
+.acad .ac-faq:first-child {
+  border-top: 1px solid #20231e35;
+}
+.acad .ac-faq > button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: left;
+  width: 100%;
+  font-weight: 500;
+  font-size: 13px;
+  gap: 15px;
+  padding: 20px 0;
+}
+.acad .ac-faq > button span {
+  font-size: 21px;
+  font-weight: 400;
+  color: #6d7565;
+}
+.acad .ac-faq p {
+  color: #737568;
+  font-size: 12px;
+  line-height: 1.85;
+  padding: 0 25px 21px 0;
+}
+.acad .ac-final-cta {
+  border-radius: 12px;
+  background: #ddeeae;
+  padding: 49px 60px;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  overflow: hidden;
+}
+.acad .ac-final-cta h2 {
+  font-size: 45px;
+  margin: 13px 0 25px;
+}
+.acad .ac-final-cta h2 > span {
+  color: #008e61;
+}
+.acad .ac-final-flower {
+  width: 230px;
+  height: 230px;
+  position: relative;
+  margin-right: 22px;
+  transform: rotate(9deg);
+}
+.acad .ac-final-flower > svg {
+  width: 100%;
+  height: 100%;
+  color: #008e61;
+}
+.acad .ac-final-flower > span {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #f5f3de;
+  font-size: 23px;
+  line-height: 1.15;
+  font-weight: 500;
+  text-align: center;
+  letter-spacing: -0.5px;
+}
+.acad .ac-final-flower i {
+  font-family: inherit;
+  font-size: 34px;
+  font-weight: 400;
+}
+.acad .ac-cta-doodle {
+  position: absolute;
+  width: 140px;
+  right: 305px;
+  bottom: 37px;
+  transform: rotate(-15deg);
+}
+.acad .ac-course-dialog {
+  padding: 0;
+  border: 1px solid #20231e;
+  border-radius: 12px;
+  background: #f7f6ef;
+  color: #20231e;
+  max-width: 640px;
+  width: calc(100% - 32px);
+  max-height: calc(100dvh - 48px);
+  margin: auto;
+}
+.acad .ac-course-dialog::backdrop {
+  background: #20231e99;
+  backdrop-filter: blur(5px);
+}
+.acad .ac-dialog-inner {
+  padding: 32px;
+}
+.acad .ac-dialog-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+.acad .ac-close-button {
+  width: 34px;
+  height: 34px;
+  border: 1px solid #20231e66;
+  border-radius: 50%;
+  font-size: 25px;
+  line-height: 1;
+}
+.acad .ac-dialog-inner h2 {
+  font-size: 37px;
+}
+.acad .ac-dialog-description {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #6b6d63;
+  margin-top: 18px;
+}
+.acad .ac-dialog-stats {
+  display: flex;
+  gap: 18px;
+  font-size: 11px;
+  border-block: 1px solid #20231e33;
+  padding: 18px 0;
+  margin: 22px 0;
+  align-items: center;
+}
+.acad .ac-dialog-stats strong {
+  margin-left: auto;
+  font-size: 20px;
+}
+.acad .ac-dialog-inner h3 {
+  font-size: 17px;
+  font-weight: 550;
+}
+.acad .ac-module-list {
+  margin: 17px 0 26px;
+}
+.acad .ac-module-list li {
+  display: flex;
+  gap: 15px;
+  border-bottom: 1px solid #20231e22;
+  padding: 14px 0;
+  font-size: 13px;
+  align-items: center;
+}
+.acad .ac-module-list li > span {
+  color: #008e61;
+  font-size: 10px;
+}
+.acad .ac-module-list li > svg {
+  width: 13px;
+  margin-left: auto;
+}
+.acad .ac-dialog-cta {
+  width: 100%;
+  justify-content: space-between;
+}
+.acad .ac-dialog-note {
+  color: #74766a;
+  font-size: 10px;
+  text-align: center;
+  margin-top: 14px;
+}
+@media (min-width: 1440px) {
+.acad .ac-hero {
+    padding-block: 75px;
+  }
+.acad .ac-hero h1 {
+    font-size: 96px;
+  }
+}
+@media (max-width: 1100px) {
+.acad .ac-shell {
+    width: calc(100% - 72px);
+  }
+.acad .ac-hero h1 {
+    font-size: 75px;
+  }
+.acad .ac-heading-asterisk {
+    font-size: 65px;
+    right: -65px;
+  }
+.acad .ac-hero {
+    padding-block: 55px;
+  }
+.acad .ac-hero-sticker {
+    right: -8px;
+    font-size: 16px;
+    padding: 12px 15px;
+  }
+.acad .ac-hero-sticker span {
+    font-size: 10px;
+  }
+.acad .ac-hero-note {
+    font-size: 8px;
+  }
+.acad .ac-course-card h3 {
+    font-size: 21px;
+  }
+.acad .ac-art-tag {
+    font-size: 6px;
+    right: 10px;
+  }
+.acad .ac-art-code {
+    left: 11px;
+    font-size: 8px;
+  }
+.acad .ac-approach-inner {
+    gap: 65px;
+  }
+.acad .ac-approach-spark {
+    right: 0;
+    width: 48px;
+    bottom: 5px;
+  }
+.acad .ac-faq-section {
+    gap: 70px;
+  }
+.acad .ac-final-cta {
+    padding-inline: 40px;
+  }
+.acad .ac-final-flower {
+    width: 200px;
+    height: 200px;
+    margin-right: 0;
+  }
+.acad .ac-cta-doodle {
+    right: 230px;
+    width: 100px;
+  }
+}
+@media (max-width: 800px) {
+.acad .ac-shell {
+    width: calc(100% - 44px);
+  }
+.acad .ac-hero {
+    gap: 0;
+    padding-top: 43px;
+    padding-bottom: 45px;
+  }
+.acad .ac-hero h1 {
+    font-size: 62px;
+    letter-spacing: -3.8px;
+  }
+.acad .ac-heading-asterisk {
+    font-size: 49px;
+    right: -48px;
+    bottom: 0;
+  }
+.acad .ac-hero .ac-eyebrow {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+.acad .ac-hero-description {
+    font-size: 12px;
+  }
+.acad .ac-hero-note {
+    max-width: 230px;
+    line-height: 1.6;
+  }
+.acad .ac-hero-visual img {
+    width: 120%;
+    margin-left: -10%;
+  }
+.acad .ac-image-label {
+    left: 5px;
+    font-size: 7px;
+    padding: 7px 10px;
+    top: -2px;
+  }
+.acad .ac-hero-sticker {
+    font-size: 14px;
+    bottom: 5px;
+  }
+.acad .ac-visual-caption {
+    font-size: 6px;
+    letter-spacing: 0.7px;
+    margin-top: 25px;
+  }
+.acad .ac-ticker {
+    padding-block: 13px;
+  }
+.acad .ac-ticker span {
+    font-size: 19px;
+  }
+.acad .ac-ticker > div {
+    min-width: 1000px;
+  }
+.acad .ac-courses-section {
+    padding-top: 58px;
+  }
+.acad .ac-section-heading h2 {
+    font-size: 34px;
+  }
+.acad .ac-section-heading > p {
+    font-size: 11px;
+  }
+.acad .ac-course-count {
+    display: none;
+  }
+.acad .ac-course-grid {
+    gap: 30px 18px;
+  }
+.acad .ac-art-tag {
+    display: none;
+  }
+.acad .ac-art-code {
+    top: 10px;
+    font-size: 7px;
+  }
+.acad .ac-course-card h3 {
+    font-size: 18px;
+    min-height: 72px;
+    max-width: 100%;
+  }
+.acad .ac-card-meta {
+    font-size: 8px;
+  }
+.acad .ac-card-bottom {
+    font-size: 9px;
+  }
+.acad .ac-card-bottom button {
+    gap: 5px;
+  }
+.acad .ac-card-bottom strong {
+    font-size: 12px;
+  }
+.acad .ac-art-arrow {
+    width: 23px;
+    height: 23px;
+    right: 9px;
+    bottom: 9px;
+  }
+.acad .ac-approach-inner {
+    gap: 40px;
+    padding-block: 55px;
+  }
+.acad .ac-approach-copy h2 {
+    font-size: 34px;
+  }
+.acad .ac-approach-copy > p:not(.ac-eyebrow) {
+    font-size: 12px;
+  }
+.acad .ac-approach-spark {
+    display: none;
+  }
+.acad .ac-principles h3 {
+    font-size: 14px;
+  }
+.acad .ac-principles p {
+    font-size: 11px;
+  }
+.acad .ac-principle-icon {
+    font-size: 25px;
+  }
+.acad .ac-principles > div {
+    gap: 10px;
+  }
+.acad .ac-faq-section {
+    gap: 45px;
+    padding-block: 60px;
+  }
+.acad .ac-faq-section h2 {
+    font-size: 34px;
+  }
+.acad .ac-faq > button {
+    font-size: 12px;
+  }
+.acad .ac-final-cta {
+    padding: 35px;
+  }
+.acad .ac-final-cta h2 {
+    font-size: 35px;
+  }
+.acad .ac-final-flower {
+    width: 170px;
+    height: 170px;
+  }
+.acad .ac-final-flower > span {
+    font-size: 19px;
+  }
+.acad .ac-cta-doodle {
+    display: none;
+  }
+}
+@media (max-width: 600px) {
+.acad .ac-hero {
+    grid-template-columns: 1fr;
+    padding-top: 35px;
+    padding-bottom: 30px;
+  }
+.acad .ac-hero h1 {
+    font-size: clamp(65px, 15.3vw, 86px);
+    letter-spacing: -4px;
+  }
+.acad .ac-hero .ac-eyebrow {
+    font-size: 9px;
+    margin-bottom: 22px;
+  }
+.acad .ac-hero-description {
+    font-size: 14px;
+    margin-top: 27px;
+  }
+.acad .ac-heading-asterisk {
+    font-size: 66px;
+    right: -69px;
+  }
+.acad .ac-hero-note {
+    font-size: 9px;
+    max-width: none;
+    margin-top: 21px;
+  }
+.acad .ac-hero-visual {
+    margin-top: 32px;
+    margin-inline: 8px;
+  }
+.acad .ac-hero-visual img {
+    width: 104%;
+    margin-left: -2%;
+  }
+.acad .ac-image-label {
+    left: 15px;
+    top: 10px;
+    font-size: 8px;
+  }
+.acad .ac-hero-sticker {
+    right: -8px;
+    bottom: 19px;
+    padding: 12px 17px;
+    font-size: 17px;
+  }
+.acad .ac-visual-caption {
+    margin-top: 8px;
+    font-size: 6px;
+  }
+.acad .ac-ticker > div {
+    min-width: 950px;
+    gap: 20px;
+  }
+.acad .ac-ticker span {
+    font-size: 18px;
+  }
+.acad .ac-ticker svg {
+    width: 21px;
+    height: 21px;
+  }
+.acad .ac-courses-section {
+    padding-top: 45px;
+    padding-bottom: 42px;
+  }
+.acad .ac-section-heading {
+    display: block;
+    margin-bottom: 24px;
+  }
+.acad .ac-section-heading h2 {
+    font-size: 33px;
+    margin-top: 10px;
+    letter-spacing: -1.4px;
+  }
+.acad .ac-section-heading > p {
+    margin-top: 17px;
+    font-size: 12px;
+  }
+.acad .ac-eyebrow {
+    font-size: 8px;
+    letter-spacing: 1.3px;
+  }
+.acad .ac-course-toolbar {
+    padding-bottom: 20px;
+    margin-bottom: 22px;
+  }
+.acad .ac-filters {
+    gap: 5px;
+  }
+.acad .ac-filter {
+    font-size: 10px;
+    padding: 8px 11px;
+    gap: 6px;
+  }
+.acad .ac-course-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+.acad .ac-art-panel {
+    aspect-ratio: 1.62;
+  }
+.acad .ac-art-tag {
+    display: inline;
+    font-size: 7px;
+    top: 20px;
+    right: 15px;
+  }
+.acad .ac-art-code {
+    font-size: 8px;
+    top: 15px;
+    left: 15px;
+  }
+.acad .ac-art-arrow {
+    width: 29px;
+    height: 29px;
+    bottom: 13px;
+    right: 14px;
+  }
+.acad .ac-card-meta {
+    font-size: 10px;
+    margin-top: 15px;
+  }
+.acad .ac-course-card h3 {
+    font-size: 23px;
+    min-height: 0;
+    max-width: 90%;
+    margin-bottom: 15px;
+  }
+.acad .ac-card-bottom {
+    padding-top: 12px;
+    font-size: 11px;
+  }
+.acad .ac-card-bottom strong {
+    font-size: 14px;
+  }
+.acad .ac-card-bottom button {
+    gap: 13px;
+  }
+.acad .ac-course-footnote {
+    font-size: 10px;
+    margin-top: 32px;
+  }
+.acad .ac-approach-inner {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding-block: 42px;
+  }
+.acad .ac-approach-copy h2 {
+    font-size: 35px;
+  }
+.acad .ac-approach-copy > p:not(.ac-eyebrow) {
+    font-size: 13px;
+  }
+.acad .ac-approach-spark {
+    display: block;
+    right: 3px;
+    bottom: 8px;
+    width: 42px;
+  }
+.acad .ac-principles h3 {
+    font-size: 15px;
+  }
+.acad .ac-principles p {
+    font-size: 12px;
+  }
+.acad .ac-principles > div {
+    padding-block: 20px;
+    gap: 14px;
+  }
+.acad .ac-principle-icon {
+    margin-left: 7px;
+  }
+.acad .ac-faq-section {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding-block: 45px;
+  }
+.acad .ac-faq-section > div:first-child {
+    position: relative;
+  }
+.acad .ac-faq-doodle {
+    position: absolute;
+    right: 20px;
+    top: 3px;
+    font-size: 46px;
+    width: 51px;
+    height: 60px;
+  }
+.acad .ac-faq > button {
+    font-size: 13px;
+    padding-block: 18px;
+  }
+.acad .ac-final-cta {
+    padding: 30px 23px 135px;
+  }
+.acad .ac-final-cta h2 {
+    font-size: 32px;
+  }
+.acad .ac-final-flower {
+    position: absolute;
+    width: 135px;
+    height: 135px;
+    bottom: -18px;
+    right: 12px;
+  }
+.acad .ac-final-flower > span {
+    font-size: 15px;
+  }
+.acad .ac-final-flower i {
+    font-size: 23px;
+  }
+.acad .ac-final-cta .ac-button {
+    font-size: 11px;
+    gap: 23px;
+    padding: 13px 16px;
+  }
+.acad .ac-cta-doodle {
+    display: block;
+    width: 110px;
+    right: 170px;
+    bottom: 14px;
+  }
+.acad .ac-dialog-inner {
+    padding: 23px;
+  }
+.acad .ac-dialog-inner h2 {
+    font-size: 30px;
+  }
+.acad .ac-dialog-stats {
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 10px;
+  }
+.acad .ac-dialog-stats strong {
+    font-size: 18px;
+  }
+.acad .ac-dialog-description {
+    font-size: 13px;
+  }
+.acad .ac-module-list li {
+    font-size: 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+.acad *,
+.acad *::before,
+.acad *::after {
+    transition: none !important;
+  }
+}

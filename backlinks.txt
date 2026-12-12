@@ -1,0 +1,32 @@
+ANQARION BACKLINKS
+Official profiles linked from anqarion.com (footer, JSON-LD sameAs, llms.txt, KodaAi chat).
+Each profile should link back to https://anqarion.com in its bio / website field.
+Source of truth in code: src/seo.ts (ORG_PROFILES, FOUNDER_SAME_AS).
+
+== COMPANY: Anqarion (Anqariondevs) ==
+instagram   https://www.instagram.com/anqarion.labs/
+linkedin    https://www.linkedin.com/company/anqarion/
+github      https://github.com/anqarions
+
+== CEO: Aiden Shoroz (Shafayet Islam Shoroz) ==
+instagram   https://www.instagram.com/aidnth14/
+linkedin    https://www.linkedin.com/in/shafayet-islam-shoroz-a22405417/
+behance     https://www.behance.net/aidenshoroz
+github      https://github.com/aidnth14
+itch.io     https://aiden-shoroz.itch.io/
+
+Also kept (already live):
+facebook    https://www.facebook.com/aiden.shoroz
+dev.to      https://dev.to/aidnth14
+about.me    https://about.me/shoroz
+
+== CTO: Shahmir Ahmed Riddo (also Ahmed Shahmir Riddo) ==
+linkedin    https://www.linkedin.com/in/ahmed-shahmir-riddo-776092297/
+github      https://github.com/Shahmir-Riddo
+instagram   https://www.instagram.com/riddo.nt/
+
+== TODO (off-site) ==
+[ ] Put https://anqarion.com in every profile's website/bio field above
+[ ] Google Business Profile named "Anqarion"
+[ ] Clutch, GoodFirms, Crunchbase listings
+[ ] "Built by Anqarion" footer link on polrware, drydown, heydearly, pllya

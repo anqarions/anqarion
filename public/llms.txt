@@ -1,0 +1,69 @@
+# Anqarion (Anqariondevs)
+
+> Anqarion (also Anqariondevs, at anqarion.com) is an independent digital studio that builds secure websites, web apps, mobile apps and backend systems for industrial businesses (manufacturers, factories, engineering firms, suppliers) and for new businesses launching on day one. Every build ships with secure system design, protected data and 90+ Lighthouse scores, and clients own all code at launch.
+
+Co-founded by Aiden Shoroz (Shafayet Islam Shoroz, CEO), Shajid Bin Khorshed (CCO) and Shahmir Ahmed Riddo (CTO), and led by Aiden Shoroz. Also written as Anqariondevs, Anqarion Devs or AnqarionDevs. Official site: https://anqarion.com (formerly nonamedevs.com); the GitHub organisation is anqarions. Works remotely with clients worldwide from GMT+6. Contact: hello@anqariondevs.com, WhatsApp +880 1982 607414.
+
+## Key pages
+
+- [Home](https://anqarion.com/): who Anqariondevs builds for, services, featured work, process and FAQ
+- [Services](https://anqarion.com/services): what Anqarion builds (web platforms, mobile apps, backend and APIs, data and cloud, speed and SEO), three engagement models with timelines, what every build includes, the project process and an FAQ
+- [Projects](https://anqarion.com/projects): case studies of Polrware (ecommerce storefront), Drydown (fragrance catalogue web app) and piven llya (video editor portfolio), with live previews
+- [Vision](https://anqarion.com/vision): the studio's beliefs and approach
+- [Leadership: Aiden Shoroz](https://anqarion.com/aidenshoroz): co-founder profile, focus areas and certifications
+- [KodaAi](https://kodaai-app.vercel.app): the AI assistant Anqariondevs built in house for the site chat and routine email, with human approval for anything sensitive
+- [Leadership: Shajid Bin Khorshed](https://anqarion.com/shajidbinkhorshed): Chief Creative Officer (CCO) and co-founder profile and focus areas
+- [Leadership: Shahmir Ahmed Riddo](https://anqarion.com/shahmirahmedriddo): Chief Technology Officer (CTO) and co-founder profile and focus areas
+- [Anqarion Academy](https://anqarion.com/academy): learning tracks on web foundations, secure systems, speed and SEO, and shipping to production
+- [Start a project](https://anqarion.com/start): project brief and call booking
+- [Legal](https://anqarion.com/legal): terms of service, refunds and cancellation, privacy policy, cookies, ownership and copyright, licences and contact, under the laws of Bangladesh (updated 2026-12-11)
+
+## Services
+
+- Custom business websites, landing pages and redesigns (never templates)
+- Online stores, product catalogues and quote request systems for industrial companies
+- Web applications and platforms: frontend, backend API, database design, auth, billing and integrations
+- iOS and Android apps with React Native
+- Secure system design: database architecture, access control, encrypted connections, strict security headers, automated backups
+- Technical SEO and performance: Core Web Vitals, structured data, sitemaps, 90+ Lighthouse targets
+
+## Engagements
+
+- Launch Sprint: 2 to 4 weeks (marketing sites, MVPs, storefronts)
+- Full Product Build: 4 to 10 weeks (platforms ready to scale)
+- Speed and SEO Overhaul: 1 to 2 weeks (existing sites)
+- 50% advance before development, full refund if cancelled within two days of confirmation
+- Live staging URL in week one; full repository, documentation and admin credentials handed over at launch
+
+## Policies
+
+- Governed by the laws of Bangladesh (Contract Act 1872; electronic confirmation recognised under the ICT Act 2006); disputes go to good faith talks, then arbitration under the Arbitration Act 2001 or the courts of Bangladesh
+- Privacy under Bangladesh's Personal Data Protection Act 2026: no analytics, advertising or tracking cookies; the site chat stays in the visitor's browser; processors are Vercel (hosting) and Brevo (email)
+- Ownership: copyright in custom code, design and content passes to the client on full payment; no third party logos are displayed on anqarion.com
+- Copyright notices, data requests and security reports: hello@anqariondevs.com ([security.txt](https://anqarion.com/.well-known/security.txt))
+
+## Work
+
+- [Polrware](https://polrware.vercel.app/): winter outerwear storefront with interactive product views and an outfit builder; 95+ performance, 96+ accessibility, 100 best practices, 100 SEO
+- [Drydown](https://drydown.space/): fragrance diary with instant search across 24,000+ scents
+- [piven llya](https://pllya.vercel.app/): video editor portfolio with a live WebGL ASCII hero and 141 clips streamed from Google Drive
+
+## Official profiles
+
+- [Anqarion on LinkedIn](https://www.linkedin.com/company/anqarion/)
+- [Anqarion on GitHub (anqarions)](https://github.com/anqarions)
+- [Anqarion on Instagram (@anqarion.labs)](https://www.instagram.com/anqarion.labs/)
+- [Aiden Shoroz (Shafayet Islam Shoroz), CEO, on LinkedIn](https://www.linkedin.com/in/shafayet-islam-shoroz-a22405417/)
+- [Aiden Shoroz on Behance](https://www.behance.net/aidenshoroz)
+- [Aiden Shoroz on GitHub](https://github.com/aidnth14)
+- [Aiden Shoroz on Instagram](https://www.instagram.com/aidnth14/)
+- [Aiden Shoroz on itch.io](https://aiden-shoroz.itch.io/)
+- [Shahmir Ahmed Riddo, CTO, on LinkedIn](https://www.linkedin.com/in/ahmed-shahmir-riddo-776092297/)
+- [Shahmir Ahmed Riddo on GitHub](https://github.com/Shahmir-Riddo)
+- [Shahmir Ahmed Riddo on Instagram](https://www.instagram.com/riddo.nt/)
+
+## Optional
+
+- [Full details for AI assistants](https://anqarion.com/llms-full.txt)
+- [SEO audit report (PDF)](https://anqarion.com/reports/anqariondevs-seo-audit-2026-11-28.pdf): independent audit, 15 of 16 checks passed
+- [Sitemap](https://anqarion.com/sitemap.xml)
