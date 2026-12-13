@@ -2,6 +2,8 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "anqarion",
   "compatibility_date": "2026-12-08",
+  "workers_dev": true,
+  "preview_urls": true,
   "observability": {
     "enabled": true
   },
